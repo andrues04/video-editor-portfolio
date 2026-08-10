@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO & Social Metadata -->
+  <title>Video Editor & Visual Designer | Portfolio</title>
+  <meta name="description"
+    content="Portfolio of a freelance Video Editor & Visual Designer specializing in reels, social media content, kinetic typography, and promotional graphics." />
+  <meta name="keywords"
+    content="Video Editor, Visual Designer, Premiere Pro, CapCut, Photoshop, Reels, Social Media Video, Goret's Cafe, Content Creator" />
+  <meta name="author" content="Arumugam E" />
+
+  <!-- OpenGraph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Video Editor & Visual Designer | Portfolio" />
+  <meta property="og:description" content="Editing stories. Designing visuals. Creating content that gets noticed." />
+  <meta property="og:image" content="assets/images/img03.jpeg" />
+
+  <!-- Google Fonts: Space Grotesk & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+
+<body>
+
+  <!-- =========================================================================
+       1. NAVIGATION BAR
+       ========================================================================= -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="site-brand" id="navBrand">
+        <span class="brand-rec-dot"></span>
+        <span id="brandName">ARUMUGAM E</span>
+        <span class="brand-role">VIDEO & DESIGN</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#work" class="nav-link">Work</a></li>
+          <li><a href="#case-study" class="nav-link">Goret's Cafe</a></li>
+          <li><a href="#design-work" class="nav-link">Design</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#process" class="nav-link">Process</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <a href="assets/Arumugam_E_Resume_VideoEditor_GraphicDesigner. (2).pdf"
+            download="Arumugam_E_Resume_VideoEditor_GraphicDesigner.pdf" target="_blank" class="btn btn-secondary"
+            id="headerResumeBtn">Resume</a>
+        </div>
+      </nav>
+
+      <!-- Mobile Hamburger Button -->
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-nav-drawer" id="mobileNavDrawer">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#work" class="nav-link">Selected Work</a>
+      <a href="#case-study" class="nav-link">Goret's Cafe Case Study</a>
+      <a href="#more-edits" class="nav-link">More Edits</a>
+      <a href="#design-work" class="nav-link">Design Work</a>
+      <a href="#skills" class="nav-link">Skills & Tools</a>
+      <a href="#process" class="nav-link">Creative Process</a>
+      <a href="#about" class="nav-link">About & Resume</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </div>
+  </header>
+
+  <!-- =========================================================================
+       2. HERO SECTION
+       ========================================================================= -->
+  <section id="home" class="hero-section">
+    <div class="hero-backdrop-effects">
+      <div class="hero-grid-lines"></div>
+      <div class="hero-glow-spot"></div>
+    </div>
+
+    <div class="container hero-content">
+      <div class="hero-badge">
+        <span class="status-dot"></span>
+        <span>Available for Freelance & Projects</span>
+      </div>
+
+      <h1 class="hero-title">
+        VIDEO EDITOR<br />
+        <span class="highlight">& VISUAL DESIGNER</span>
+      </h1>
+
+      <p class="hero-subtitle" id="heroTagline">
+        Editing stories. Designing visuals. Creating content that gets noticed.
+      </p>
+
+      <div class="hero-cta-group">
+        <a href="#work" class="btn btn-primary">
+          <span>View My Work</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <polyline points="6 9 12 15 18 9" />
+          </svg>
+        </a>
+        <a href="#contact" class="btn btn-secondary" id="heroEmailBtn">
+          <span>Let's Work Together</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="5" y1="12" x2="19" y2="12" />
+            <polyline points="12 5 19 12 12 19" />
+          </svg>
+        </a>
+      </div>
+
+      <!-- Hero Timeline Visual Aesthetic Element -->
+      <div class="hero-timeline-card">
+        <div class="timeline-header">
+          <div class="timecode-display">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+              <polygon points="5 3 19 12 5 21 5 3" />
+            </svg>
+            <span class="timecode-digits" id="heroTimecode">01:02:14:18</span>
+          </div>
+          <div style="display: flex; gap: 0.5rem; align-items: center;">
+            <span class="fps-badge">24.00 FPS</span>
+            <span class="fps-badge">4K UHD</span>
+            <span class="fps-badge">PRORES 422</span>
+          </div>
+        </div>
+
+        <div class="timeline-tracks">
+          <div class="timeline-playhead-line"></div>
+
+          <div class="timeline-track">
+            <span class="track-label">V2</span>
+            <div class="track-clips">
+              <div class="clip-block clip-graphics" style="flex: 2;">Motion Lower Third</div>
+              <div class="clip-block clip-graphics" style="flex: 3;">Kinetic Text Callout</div>
+              <div class="clip-block clip-graphics" style="flex: 2;">Overlay Matte</div>
+            </div>
+          </div>
+
+          <div class="timeline-track">
+            <span class="track-label">V1</span>
+            <div class="track-clips">
+              <div class="clip-block clip-video" style="flex: 3;">01_Gorets_Theatrical_4K</div>
+              <div class="clip-block clip-video" style="flex: 2;">02_B-Roll_Roast</div>
+              <div class="clip-block clip-video" style="flex: 4;">03_LatteArt_SpeedRamp</div>
+            </div>
+          </div>
+
+          <div class="timeline-track">
+            <span class="track-label">A1</span>
+            <div class="track-clips">
+              <div class="clip-block clip-audio" style="flex: 5;">Ambient_Cafe_Beat_Mastered.wav</div>
+              <div class="clip-block clip-audio" style="flex: 4;">Grinder_SFX_Sync.wav</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       3. FEATURED / SELECTED WORK (GRID + CATEGORY FILTERS)
+       ========================================================================= -->
+  <section id="work" class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Portfolio Showcase</span>
+        <h2 class="section-title">Selected Work</h2>
+        <p class="section-desc">
+          A curated collection of short-form reels, commercial promotional edits, social media video campaigns, and
+          visual poster designs.
+        </p>
+      </div>
+
+      <!-- Filter Controls -->
+      <div class="portfolio-filter-bar">
+        <div class="filter-pills">
+          <button class="filter-btn active" data-filter="all">All Work</button>
+          <button class="filter-btn" data-filter="video">Video Editing</button>
+          <button class="filter-btn" data-filter="reels">Reels & Vertical</button>
+          <button class="filter-btn" data-filter="social">Social Media</button>
+          <button class="filter-btn" data-filter="promos">Promotional</button>
+          <button class="filter-btn" data-filter="design">Graphic Design</button>
+          <button class="filter-btn" data-filter="posters">Posters</button>
+        </div>
+      </div>
+
+      <!-- Portfolio Grid -->
+      <div class="portfolio-grid" id="selectedWorkGrid">
+        <!-- Rendered via JavaScript from DB / Initial Data -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       4. GORET'S CAFE — DEDICATED CLIENT CASE STUDY
+       ========================================================================= -->
+  <section id="case-study" class="section-padding case-study-section">
+    <div class="container">
+      <div class="case-study-card">
+        <div class="case-study-layout">
+          <div>
+            <div class="cs-badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                <polygon
+                  points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg>
+              <span>Featured Client Project</span>
+            </div>
+
+            <h2 class="cs-title">Goret's Cafe</h2>
+            <div class="cs-role-label">Theatrical Promotional Advertisement & Social Media Content</div>
+
+            <p class="cs-description">
+              Freelance creative work created for Goret's Cafe, including theatrical advertising videos, social media
+              reels, promotional visuals, and
+              poster designs. Focused on showcasing food offerings, cafe ambience, special offers, and celebratory
+              events with engaging visual transitions.
+            </p>
+
+            <!-- Project Information Panel -->
+            <div class="cs-info-panel">
+              <div>
+                <div class="info-item-label">Role</div>
+                <div class="info-item-value">Freelance Video Editor & Designer</div>
+              </div>
+              <div>
+                <div class="info-item-label">Client</div>
+                <div class="info-item-value">Goret's Cafe</div>
+              </div>
+              <div>
+                <div class="info-item-label">Type</div>
+                <div class="info-item-value">Theatrical Ad & Social Media</div>
+              </div>
+              <div>
+                <div class="info-item-label">Deliverables</div>
+                <div class="info-item-value">Theatrical Ad, Reels, Posters</div>
+              </div>
+            </div>
+
+            <div class="project-tools-row">
+              <span class="tool-chip">Adobe Premiere Pro</span>
+              <span class="tool-chip">CapCut</span>
+              <span class="tool-chip">Adobe Photoshop</span>
+              <span class="tool-chip">Canva</span>
+            </div>
+          </div>
+
+          <!-- Media Showcase -->
+          <div class="cs-media-showcase">
+            <div class="cs-primary-media" id="csVideoTrigger">
+              <img id="csPrimaryThumb" src="assets/images/img05.png" alt="Goret's Cafe Theatrical Ad Thumbnail" />
+              <div class="media-hover-overlay">
+                <div class="play-action-btn">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <polygon points="5 3 19 12 5 21 5 3" />
+                  </svg>
+                </div>
+              </div>
+              <div class="media-type-badge">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="5 3 19 12 5 21 5 3" />
+                </svg>
+                <span>Watch Brand Reel</span>
+              </div>
+            </div>
+
+            <div class="cs-thumbnails-strip" id="csThumbnailsStrip">
+              <!-- Rendered via JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       5. OTHER EDITS (CINEMATIC HORIZONTAL/VERTICAL GALLERY)
+       ========================================================================= -->
+  <section id="more-edits" class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Video Library</span>
+        <h2 class="section-title">More Edits</h2>
+        <p class="section-desc">
+          Short-form vertical reels (9:16) and rapid motion cuts crafted for high social engagement on Instagram,
+          TikTok, and YouTube Shorts.
+        </p>
+      </div>
+
+      <div class="reels-scroll-container" id="moreEditsContainer">
+        <!-- Rendered via JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       6. DESIGN WORK (POSTERS & GRAPHICS MASONRY)
+       ========================================================================= -->
+  <section id="design-work" class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Visual & Print</span>
+        <h2 class="section-title">Design Work</h2>
+        <p class="section-desc">
+          Posters, social media graphics, Photoshop compositions, Canva designs, and typography experiments. Click any
+          artwork to view in high resolution.
+        </p>
+      </div>
+
+      <div class="design-masonry" id="designMasonryGrid">
+        <!-- Rendered via JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       7. SKILLS & HONEST PROFICIENCY TIERS
+       ========================================================================= -->
+  <section id="skills" class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Capabilities</span>
+        <h2 class="section-title">Skills & Tools</h2>
+        <p class="section-desc">
+          Honest, clear representation of my workflow competencies and software proficiency.
+        </p>
+      </div>
+
+      <div class="skills-layout">
+        <!-- Video Editing -->
+        <div class="skill-category-card">
+          <div class="skill-card-header">
+            <div class="skill-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="23 7 16 12 23 17 23 7" />
+                <rect x="1" y="5" width="15" height="14" rx="2" ry="2" />
+              </svg>
+            </div>
+            <h3 class="skill-category-title">Video Editing</h3>
+          </div>
+          <div class="skill-items-list" id="skillsVideoList">
+            <!-- Rendered via JS -->
+          </div>
+        </div>
+
+        <!-- Graphic Design -->
+        <div class="skill-category-card">
+          <div class="skill-card-header">
+            <div class="skill-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 19l7-7 3 3-7 7-3-3z" />
+                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z" />
+                <path d="M2 2l7.586 7.586" />
+                <circle cx="11" cy="11" r="2" />
+              </svg>
+            </div>
+            <h3 class="skill-category-title">Graphic Design</h3>
+          </div>
+          <div class="skill-items-list" id="skillsDesignList">
+            <!-- Rendered via JS -->
+          </div>
+        </div>
+
+        <!-- UI & Visual Design -->
+        <div class="skill-category-card">
+          <div class="skill-card-header">
+            <div class="skill-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 5.5A3.5 3.5 0 0 1 8.5 2H12v7H8.5A3.5 3.5 0 0 1 5 5.5z" />
+                <path d="M12 2h3.5a3.5 3.5 0 1 1 0 7H12V2z" />
+                <path d="M12 12.5a3.5 3.5 0 1 1 7 0 3.5 3.5 0 1 1-7 0z" />
+                <path d="M5 19.5A3.5 3.5 0 0 1 8.5 16H12v3.5a3.5 3.5 0 1 1-7 0z" />
+                <path d="M5 12.5A3.5 3.5 0 0 1 8.5 9H12v7H8.5A3.5 3.5 0 0 1 5 12.5z" />
+              </svg>
+            </div>
+            <h3 class="skill-category-title">UI / Visual Design</h3>
+          </div>
+          <div class="skill-items-list" id="skillsUiList">
+            <!-- Rendered via JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       8. CREATIVE PROCESS (5 STEPS)
+       ========================================================================= -->
+  <section id="process" class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Workflow</span>
+        <h2 class="section-title">Creative Process</h2>
+        <p class="section-desc">
+          How I turn initial ideas, raw footage, and brand guidelines into polished video and visual assets.
+        </p>
+      </div>
+
+      <div class="process-grid" id="processGrid">
+        <!-- Rendered via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       9. SERVICES
+       ========================================================================= -->
+  <section id="services" class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Offerings</span>
+        <h2 class="section-title">Services</h2>
+        <p class="section-desc">
+          Specialized creative capabilities for creators, brands, and agencies.
+        </p>
+      </div>
+
+      <div class="services-grid" id="servicesGrid">
+        <!-- Rendered via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       10. ABOUT ME & RESUME / EXPERIENCE
+       ========================================================================= -->
+  <section id="about" class="section-padding">
+    <div class="container">
+      <div class="about-resume-layout">
+        <!-- Profile Box -->
+        <div class="about-profile-box">
+          <div class="profile-avatar-wrap">
+            <img id="aboutAvatar" src="assets/images/img_own.jpeg" alt="Arumugam E" />
+          </div>
+
+          <h3 class="profile-name" id="aboutName">Arumugam E</h3>
+          <div class="profile-title">Video Editor & Visual Designer</div>
+
+          <div class="contact-meta-list">
+            <div class="meta-field-row">
+              <span class="meta-field-label">Location</span>
+              <span class="meta-field-val" id="aboutLocation">Chennai / Tirunelveli</span>
+            </div>
+            <div class="meta-field-row">
+              <span class="meta-field-label">Email</span>
+              <a href="mailto:arumugame6114@gmail.com" class="meta-field-val meta-email-link" id="aboutEmail"
+                title="Click to email or copy address">arumugame6114@gmail.com</a>
+            </div>
+            <div class="meta-field-row">
+              <span class="meta-field-label">Phone</span>
+              <span class="meta-field-val" id="aboutPhone">+91 9025579753</span>
+            </div>
+          </div>
+
+          <a href="assets/Arumugam_E_Resume_VideoEditor_GraphicDesigner. (2).pdf"
+            download="Arumugam_E_Resume_VideoEditor_GraphicDesigner.pdf" target="_blank" class="btn btn-primary"
+            id="downloadResumeBtn" style="width: 100%;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            <span>Download Resume</span>
+          </a>
+        </div>
+
+        <!-- Bio & Experience -->
+        <div class="about-bio-panel">
+          <div>
+            <span class="section-tag">Background</span>
+            <h2 class="section-title" style="margin-bottom: 1rem;">A little about me</h2>
+            <div class="about-bio-text" id="aboutBio">
+              <!-- Rendered via JS -->
+            </div>
+          </div>
+
+          <div>
+            <h3 style="font-size: 1.3rem; margin-bottom: 1.25rem;">Experience & Client Work</h3>
+            <div id="experienceContainer" style="display: flex; flex-direction: column; gap: 1rem;">
+              <!-- Rendered via JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       11. CONTACT & CTA
+       ========================================================================= -->
+  <section id="contact" class="section-padding contact-section">
+    <div class="container">
+      <div class="contact-layout">
+        <!-- Contact CTA panel -->
+        <div class="contact-cta-panel">
+          <span class="section-tag">Start a Collaboration</span>
+          <h2 class="contact-headline">Have a project in mind?</h2>
+          <p class="contact-subtext">Let’s turn your idea into something worth watching.</p>
+
+          <div class="quick-links-group">
+            <a href="mailto:arumugame6114@gmail.com" class="social-pill" id="linkEmail"
+              title="Send email via your email app">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              <span>Email Me</span>
+            </a>
+            <button type="button" class="social-pill copy-email-pill" id="copyEmailBtn" title="Copy email to clipboard">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span>Copy Email</span>
+            </button>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=arumugame6114@gmail.com" target="_blank"
+              rel="noopener" class="social-pill" id="linkGmailWeb" title="Compose directly in Gmail Web">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <span>Gmail Web</span>
+            </a>
+            <a href="https://www.instagram.com/_aaru__andru_?igsh=ZGM1cXJycTl4bzM3" target="_blank" rel="noopener"
+              class="social-pill" id="linkInstagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+              <span>Instagram</span>
+            </a>
+            <a href="https://www.linkedin.com/in/arumugame04" target="_blank" rel="noopener" class="social-pill"
+              id="linkLinkedin">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <form class="contact-form" id="contactForm">
+          <div id="contactFeedback" class="form-feedback-alert"></div>
+
+          <div class="form-group">
+            <label class="form-label" for="contactName">Your Name *</label>
+            <input type="text" id="contactName" class="form-input" placeholder="e.g. Sarah Jenkins" required />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="contactEmail">Email Address *</label>
+            <input type="email" id="contactEmail" class="form-input" placeholder="e.g. sarah@brand.com" required />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="contactType">Project Type</label>
+            <select id="contactType" class="form-select">
+              <option value="Reels & Short-form Videos">Reels & Short-form Videos</option>
+              <option value="Social Media Promotional Video">Social Media Promotional Video</option>
+              <option value="Poster & Graphic Design">Poster & Graphic Design</option>
+              <option value="Full Video & Design Package">Full Video & Design Package</option>
+              <option value="Other Project Inquiry">Other Project Inquiry</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="contactMsg">Project Details & Timeline *</label>
+            <textarea id="contactMsg" class="form-textarea"
+              placeholder="Tell me about your footage, deliverables, deadline, and creative vision..."
+              required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="margin-top: 0.5rem;">
+            <span>Send Project Inquiry</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="22" y1="2" x2="11" y2="13" />
+              <polygon points="22 2 15 22 11 13 2 9 22 2" />
+            </svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       FOOTER
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div>
+        <span>© 2026 Arumugam E. All rights reserved. Video Editor & Visual Designer.</span>
+      </div>
+      <div>
+        <a href="#home" style="color: var(--accent);">Back to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       CINEMATIC VIDEO VIEWER & IMAGE LIGHTBOX MODAL
+       ========================================================================= -->
+  <div class="media-modal-backdrop" id="mediaModal">
+    <div class="modal-dialog-container" id="modalDialogContainer">
+      <div class="modal-header-bar">
+        <div class="modal-title-wrap">
+          <span class="modal-badge" id="modalBadge">Video Editing</span>
+          <h3 class="modal-project-title" id="modalProjectTitle">Project Title</h3>
+        </div>
+        <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close modal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-player-viewport">
+        <video id="modalVideo" class="modal-video-element" playsinline></video>
+        <img id="modalImage" class="modal-image-element" style="display: none;" alt="Preview" />
+      </div>
+
+      <!-- Custom Video Controls -->
+      <div class="modal-custom-controls" id="modalCustomControls">
+        <div class="scrubber-bar-wrap" id="modalScrubberBar">
+          <div class="scrubber-fill" id="modalScrubberFill"></div>
+        </div>
+
+        <div class="controls-actions-row">
+          <div class="controls-left-group">
+            <button class="ctrl-btn" id="modalPlayBtn" title="Play/Pause (Space)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="5 3 19 12 5 21 5 3" />
+              </svg>
+            </button>
+            <button class="ctrl-btn" id="modalMuteBtn" title="Mute (M)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+                <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07" />
+              </svg>
+            </button>
+            <span class="ctrl-time-display" id="modalTimeDisplay">0:00 / 0:00</span>
+          </div>
+
+          <div class="controls-right-group">
+            <button class="ctrl-btn" id="modalAspectToggleBtn" title="Toggle 9:16 Reel / 16:9 Format">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="5" y="2" width="14" height="20" rx="2" ry="2" />
+                <line x1="12" y1="18" x2="12.01" y2="18" />
+              </svg>
+            </button>
+            <button class="ctrl-btn" id="modalFullscreenBtn" title="Fullscreen (F)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Description & Tags Drawer -->
+      <div class="modal-info-drawer">
+        <p class="modal-desc-text" id="modalDesc"></p>
+        <div class="modal-tags-row" id="modalTags"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Toast Notification -->
+  <div class="toast-notification" id="copyToast" role="alert" aria-live="polite">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <polyline points="20 6 9 17 4 12"></polyline>
+    </svg>
+    <span id="toastMessage">Email copied to clipboard!</span>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/video-player.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>
